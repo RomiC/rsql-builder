@@ -62,13 +62,12 @@
   },
   "devDependencies": {
     "@types/node": "26.6.11",
-    "@typescript/native": "npm:typescript@^7.0.2",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "tsdown": "0.23.7",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
   },
   "overrides": {
     "yargs": "^18.0.0"
