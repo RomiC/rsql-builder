@@ -61,7 +61,7 @@
     "test:no-coverage": "node --test tests/*.spec.js"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "oxfmt": "^0.80.0",
